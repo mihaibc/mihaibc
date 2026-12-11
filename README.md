@@ -4,7 +4,9 @@
 
 **Head of Data & AI at Expleo Romania**
 
-Lately I’ve been working on two questions. What should a team check before shipping an AI feature? And how much of a useful desktop assistant can run on your own machine?
+I build agentic AI systems that run in production and serve thousands of users.
+
+My public projects explore two questions. What should a team check before shipping an AI feature? And how much of a useful desktop assistant can run on your own machine?
 
 ## Projects
 
